@@ -3,6 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.backend
+    restart: unless-stopped
     volumes:
       - ./:/app
     ports:
@@ -13,6 +14,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.frontend
+    restart: unless-stopped
     volumes:
       - ./:/app
     depends_on:
